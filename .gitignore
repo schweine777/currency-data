@@ -1,0 +1,8 @@
+# Generated currency graph PNGs (deployed via GitHub Pages)
+script/graph/
+graph/
+
+# Python & OS artifacts
+__pycache__/
+*.pyc
+.DS_Store
